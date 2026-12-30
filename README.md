@@ -6,7 +6,7 @@ Xcode, choose File › Add Package Dependencies and enter
 and its product:
 
 ```swift
-.package(url: "https://github.com/urnetwork/sdk-swift", from: "2026.12.22")
+.package(url: "https://github.com/urnetwork/sdk-swift", from: "2026.12.30")
 .product(name: "URnetworkSdk", package: "sdk-swift")
 ```
 
